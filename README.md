@@ -6,7 +6,7 @@ unknown: unknown আর any একই জিনিস, কিন্তু unknow
 
 Never: never বলতে বুঝায় একটা ফাংশন কখনোই কিছু রিটার্ন করতে পারবেনা, void এর ক্ষেত্রে আমরা চাইলে undefind রিটার্ন করতে পারি কিন্তু never এর ক্ষেত্রে আমরা কখনোই কোন কিছু রিটার্ন করতে পারবো না
 
-1. What is the use of enums in TypeScript? Provide an example of a numeric and string enum.
+2. What is the use of enums in TypeScript? Provide an example of a numeric and string enum.
 
 এনাম হলো অবজেক্ট এর মত একটা syntax যেখানে আমরা অবজেক্ট এর মত করে থার্ড ব্র্যাকেটের ভিতর প্রোপার্টি লিখতে পারি এবং অবজেক্ট এর মত করে ডট নটেশন দিয়ে প্রপার্টির ভ্যালু এক্সেস করতে পারি কিন্তু এটা আসলে অবজেক্ট না অবজেক্ট এর মত দেখতে| এটা হল Typescript এর একটা স্পেসিয়াল ডেটা টাইপ যার ভিতরে আমরা কনস্ট্যান্ট string ভ্যালু রাখতে পারি|
 
